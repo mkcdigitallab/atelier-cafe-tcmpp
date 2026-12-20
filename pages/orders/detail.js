@@ -1,0 +1,1 @@
+const api=require('../../utils/api');const shop=require('../../utils/shop');Page({data:{order:null,loading:true,error:''},onLoad(q){this.id=q.id;this.load();},load(){api.order(this.id).then(order=>this.setData({order,loading:false})).catch(e=>this.setData({loading:false,error:e.message}));},money(v){return shop.money(v);}});

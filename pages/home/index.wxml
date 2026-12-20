@@ -1,5 +1,5 @@
 <view class="safe-page home">
-  <view class="topline"><view><text class="eyebrow">TORRÉFIÉ AVEC SOIN · DAKAR</text><view class="brand">atelier<span>café.</span></view></view><view class="avatar">AC</view></view>
+  <view class="topline"><view><text class="eyebrow">TORRÉFIÉ AVEC SOIN · DAKAR</text><view class="brand">atelier<span>café.</span></view></view><view class="avatar" bindtap="openProfile">AC</view></view>
   <view class="hero"><image class="hero-img" mode="aspectFill" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1000&q=85"/><view class="hero-shade"></view><view class="hero-copy"><text class="hero-kicker">L'ART DU BON CAFÉ</text><text class="hero-title">Le rituel
 commence ici.</text><text class="hero-sub">Des cafés de caractère, sélectionnés pour vos plus beaux moments.</text><button class="hero-cta" bindtap="openCategory" data-slug="">Découvrir la sélection <text>↗</text></button></view></view>
   <view class="section-head"><text class="section-title">Explorer les origines</text><text class="muted">Nos cafés</text></view>

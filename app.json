@@ -1,31 +1,6 @@
 {
-  "pages": [
-    "pages/home/index",
-    "pages/catalog/index",
-    "pages/product/index",
-    "pages/favorites/index",
-    "pages/cart/index",
-    "pages/checkout/index",
-    "pages/orders/index",
-    "pages/profile/index"
-  ],
-  "window": {
-    "navigationStyle": "custom",
-    "backgroundColor": "#F7F5F0",
-    "backgroundTextStyle": "dark"
-  },
-  "tabBar": {
-    "custom": true,
-    "color": "#8C8982",
-    "selectedColor": "#244C3C",
-    "backgroundColor": "#FFFFFF",
-    "list": [
-      { "pagePath": "pages/home/index", "text": "Accueil" },
-      { "pagePath": "pages/catalog/index", "text": "Explorer" },
-      { "pagePath": "pages/favorites/index", "text": "Favoris" },
-      { "pagePath": "pages/cart/index", "text": "Panier" }
-    ]
-  },
-  "style": "v2",
-  "lazyCodeLoading": "requiredComponents"
+  "pages":["pages/home/index","pages/catalog/index","pages/product/index","pages/favorites/index","pages/cart/index","pages/checkout/index","pages/orders/index","pages/orders/detail","pages/profile/index"],
+  "window":{"navigationStyle":"custom","backgroundColor":"#F7F5F0","backgroundTextStyle":"dark"},
+  "tabBar":{"custom":true,"color":"#8C8982","selectedColor":"#244C3C","backgroundColor":"#FFFFFF","list":[{"pagePath":"pages/home/index","text":"Accueil"},{"pagePath":"pages/catalog/index","text":"Explorer"},{"pagePath":"pages/favorites/index","text":"Favoris"},{"pagePath":"pages/cart/index","text":"Panier"}]},
+  "style":"v2","lazyCodeLoading":"requiredComponents"
 }
