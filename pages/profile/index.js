@@ -1,0 +1,1 @@
+const config=require('../../utils/config');Page({data:{msisdn:'',version:'API V1 · démonstration'},onLoad(){this.setData({msisdn:config.MSISDN});},orders(){wx.navigateTo({url:'/pages/orders/index'});},favorites(){wx.switchTab({url:'/pages/favorites/index'});}});

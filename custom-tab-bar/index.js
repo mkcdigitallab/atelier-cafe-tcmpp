@@ -1,0 +1,1 @@
+Component({data:{selected:0,list:[{pagePath:'/pages/home/index',text:'Accueil',icon:'⌂'},{pagePath:'/pages/catalog/index',text:'Explorer',icon:'⌕'},{pagePath:'/pages/favorites/index',text:'Favoris',icon:'♡'},{pagePath:'/pages/cart/index',text:'Panier',icon:'▢'}]},methods:{switchTab(e){const url=e.currentTarget.dataset.url;wx.switchTab({url});}}});

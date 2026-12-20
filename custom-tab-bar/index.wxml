@@ -1,0 +1,1 @@
+<view class="tab-wrap"><view class="tab-pill"><view wx:for="{{list}}" wx:key="pagePath" class="tab-item" data-url="{{item.pagePath}}" bindtap="switchTab"><text class="tab-icon">{{item.icon}}</text><text class="tab-label">{{item.text}}</text></view></view></view>

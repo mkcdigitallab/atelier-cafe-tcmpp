@@ -1,0 +1,1 @@
+.page-title{margin:14rpx 0 34rpx}.order{padding:26rpx;margin-bottom:18rpx;display:flex;flex-direction:column;gap:20rpx}.order-id{font-weight:700}.status{background:#E7EEE7;color:#315E43;border-radius:99rpx;padding:8rpx 16rpx;font-size:19rpx}.order-link{color:#94714E;font-size:21rpx}
