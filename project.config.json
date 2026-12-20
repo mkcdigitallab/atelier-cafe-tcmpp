@@ -1,9 +1,28 @@
 {
   "description": "Atelier Café - mini-app TCMPP",
-  "packOptions": { "ignore": [{ "type": "folder", "value": "node_modules" }, { "type": "file", "value": "package-lock.json" }, { "type": "file", "value": "README.md" }] },
-  "setting": { "urlCheck": false, "es6": true, "postcss": true, "minified": true, "compileHotReLoad": true },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "postcss": false,
+    "minified": true,
+    "newFeature": true,
+    "autoAudits": false,
+    "nodeModules": true,
+    "uploadWithSourceMap": true,
+    "uglifyFileName": true,
+    "remoteDebugLogEnable": true,
+    "prefetch": false
+  },
+  "TCMPPLibVersion": "2.2.4",
   "compileType": "miniprogram",
-  "appid": "",
+  "packOptions": {
+    "ignore": [
+      { "type": "folder", "value": "node_modules" },
+      { "type": "suffix", "value": ".md" }
+    ]
+  },
+  "debugOptions": { "hidedInDevtools": [] },
   "projectname": "atelier-cafe-tcmpp",
-  "libVersion": "2.22.0"
+  "scripts": {},
+  "SASappid": ""
 }
